@@ -1,0 +1,24 @@
+{
+  "feature": {
+    "img_size": 224,
+    "orientations": 12,
+    "pixels_per_cell": [
+      16,
+      16
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "pyramid_levels": [
+      1
+    ],
+    "use_flip": true
+  },
+  "model": "rbf",
+  "C": 100.0,
+  "gamma": "scale",
+  "use_scaling": true,
+  "use_pca": true,
+  "pca_var": 0.95
+}

@@ -1,0 +1,4 @@
+model,Fine-Tuned (Unfrozen),Feature Extraction (Frozen)
+cnn,0.4685,
+resnet,0.9278,0.924
+vit,0.2473,0.9524

@@ -1,0 +1,12 @@
+#big files (model saves, HOG feature saves)
+*.joblib
+*.pth
+classical_cache/
+
+#python cache files
+__pycache__/
+*.pyc
+.env
+
+#data folder
+data/

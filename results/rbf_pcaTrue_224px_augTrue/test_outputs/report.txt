@@ -1,0 +1,218 @@
+=== Overall Metrics ===
+Accuracy: 0.6513
+
+=== Top-k Accuracy ===
+Top-1: 0.6590
+Top-5: 0.8034
+
+=== AUROC / AUPR ===
+AUROC (Macro): 0.9589
+AUROC (Weighted): 0.9739
+AUPR (Macro): 0.5222
+AUPR (Weighted): 0.6920
+
+=== Per-Class Accuracy ===
+Faces: 1.0000
+Faces_easy: 0.9697
+Leopards: 1.0000
+Motorbikes: 0.9833
+accordion: 0.8750
+airplanes: 0.9917
+anchor: 0.1667
+ant: 0.0000
+barrel: 0.5714
+bass: 0.2500
+beaver: 0.1429
+binocular: 0.2000
+bonsai: 0.7895
+brain: 0.7333
+brontosaurus: 0.3333
+buddha: 0.7692
+butterfly: 0.8571
+camera: 0.2857
+cannon: 0.0000
+car_side: 1.0000
+ceiling_fan: 0.2857
+cellphone: 1.0000
+chair: 0.3000
+chandelier: 0.5625
+cougar_body: 0.1429
+cougar_face: 0.5000
+crab: 0.4545
+crayfish: 0.2000
+crocodile: 0.2500
+crocodile_head: 0.1429
+cup: 0.5000
+dalmatian: 0.4000
+dollar_bill: 0.8750
+dolphin: 0.1000
+dragonfly: 0.6000
+electric_guitar: 0.3636
+elephant: 0.5000
+emu: 0.2500
+euphonium: 0.4444
+ewer: 0.4615
+ferry: 0.7000
+flamingo: 0.5000
+flamingo_head: 0.0000
+garfield: 0.2000
+gerenuk: 0.0000
+gramophone: 0.2500
+grand_piano: 0.7333
+hawksbill: 0.8667
+headphone: 0.5714
+hedgehog: 0.2500
+helicopter: 0.3846
+ibis: 0.2500
+inline_skate: 0.6000
+joshua_tree: 0.4444
+kangaroo: 0.3846
+ketch: 0.8824
+lamp: 0.4444
+laptop: 0.9167
+llama: 0.4545
+lobster: 0.0000
+lotus: 0.1000
+mandolin: 0.0000
+mayfly: 0.0000
+menorah: 0.8462
+metronome: 0.2000
+minaret: 0.7273
+nautilus: 0.3333
+octopus: 0.2000
+okapi: 0.3333
+pagoda: 0.8571
+panda: 0.0000
+pigeon: 0.1667
+pizza: 0.7500
+platypus: 0.0000
+pyramid: 0.5000
+revolver: 0.8462
+rhino: 0.3333
+rooster: 0.3750
+saxophone: 0.1667
+schooner: 0.5556
+scissors: 0.1667
+scorpion: 0.3846
+sea_horse: 0.0000
+snoopy: 0.6000
+soccer_ball: 0.6667
+stapler: 0.0000
+starfish: 0.6923
+stegosaurus: 0.5556
+stop_sign: 0.4000
+strawberry: 0.0000
+sunflower: 0.6154
+tick: 0.5714
+trilobite: 1.0000
+umbrella: 0.5455
+watch: 0.8889
+water_lilly: 0.0000
+wheelchair: 0.4444
+wild_cat: 0.0000
+windsor_chair: 0.6667
+wrench: 0.5000
+yin_yang: 0.6667
+
+=== Classification Report ===
+Faces | P: 0.8571 | R: 1.0000 | F1: 0.9231 | Support: 66.0
+Faces_easy | P: 1.0000 | R: 0.9697 | F1: 0.9846 | Support: 66.0
+Leopards | P: 0.6000 | R: 1.0000 | F1: 0.7500 | Support: 30.0
+Motorbikes | P: 0.9752 | R: 0.9833 | F1: 0.9793 | Support: 120.0
+accordion | P: 0.7778 | R: 0.8750 | F1: 0.8235 | Support: 8.0
+airplanes | P: 0.8686 | R: 0.9917 | F1: 0.9261 | Support: 120.0
+anchor | P: 0.5000 | R: 0.1667 | F1: 0.2500 | Support: 6.0
+ant | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+barrel | P: 0.5714 | R: 0.5714 | F1: 0.5714 | Support: 7.0
+bass | P: 0.4000 | R: 0.2500 | F1: 0.3077 | Support: 8.0
+beaver | P: 1.0000 | R: 0.1429 | F1: 0.2500 | Support: 7.0
+binocular | P: 1.0000 | R: 0.2000 | F1: 0.3333 | Support: 5.0
+bonsai | P: 0.5357 | R: 0.7895 | F1: 0.6383 | Support: 19.0
+brain | P: 0.4400 | R: 0.7333 | F1: 0.5500 | Support: 15.0
+brontosaurus | P: 1.0000 | R: 0.3333 | F1: 0.5000 | Support: 6.0
+buddha | P: 0.6250 | R: 0.7692 | F1: 0.6897 | Support: 13.0
+butterfly | P: 0.5455 | R: 0.8571 | F1: 0.6667 | Support: 14.0
+camera | P: 0.5000 | R: 0.2857 | F1: 0.3636 | Support: 7.0
+cannon | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+car_side | P: 0.9048 | R: 1.0000 | F1: 0.9500 | Support: 19.0
+ceiling_fan | P: 0.5000 | R: 0.2857 | F1: 0.3636 | Support: 7.0
+cellphone | P: 0.8182 | R: 1.0000 | F1: 0.9000 | Support: 9.0
+chair | P: 0.4286 | R: 0.3000 | F1: 0.3529 | Support: 10.0
+chandelier | P: 0.5294 | R: 0.5625 | F1: 0.5455 | Support: 16.0
+cougar_body | P: 0.1429 | R: 0.1429 | F1: 0.1429 | Support: 7.0
+cougar_face | P: 0.7143 | R: 0.5000 | F1: 0.5882 | Support: 10.0
+crab | P: 0.2778 | R: 0.4545 | F1: 0.3448 | Support: 11.0
+crayfish | P: 0.1818 | R: 0.2000 | F1: 0.1905 | Support: 10.0
+crocodile | P: 0.2500 | R: 0.2500 | F1: 0.2500 | Support: 8.0
+crocodile_head | P: 0.2500 | R: 0.1429 | F1: 0.1818 | Support: 7.0
+cup | P: 0.8000 | R: 0.5000 | F1: 0.6154 | Support: 8.0
+dalmatian | P: 0.4000 | R: 0.4000 | F1: 0.4000 | Support: 10.0
+dollar_bill | P: 0.8750 | R: 0.8750 | F1: 0.8750 | Support: 8.0
+dolphin | P: 0.1429 | R: 0.1000 | F1: 0.1176 | Support: 10.0
+dragonfly | P: 0.6667 | R: 0.6000 | F1: 0.6316 | Support: 10.0
+electric_guitar | P: 0.3333 | R: 0.3636 | F1: 0.3478 | Support: 11.0
+elephant | P: 0.3125 | R: 0.5000 | F1: 0.3846 | Support: 10.0
+emu | P: 0.5000 | R: 0.2500 | F1: 0.3333 | Support: 8.0
+euphonium | P: 0.6667 | R: 0.4444 | F1: 0.5333 | Support: 9.0
+ewer | P: 0.7500 | R: 0.4615 | F1: 0.5714 | Support: 13.0
+ferry | P: 0.5385 | R: 0.7000 | F1: 0.6087 | Support: 10.0
+flamingo | P: 0.2632 | R: 0.5000 | F1: 0.3448 | Support: 10.0
+flamingo_head | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 7.0
+garfield | P: 1.0000 | R: 0.2000 | F1: 0.3333 | Support: 5.0
+gerenuk | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 5.0
+gramophone | P: 0.2857 | R: 0.2500 | F1: 0.2667 | Support: 8.0
+grand_piano | P: 0.6471 | R: 0.7333 | F1: 0.6875 | Support: 15.0
+hawksbill | P: 0.3939 | R: 0.8667 | F1: 0.5417 | Support: 15.0
+headphone | P: 0.4444 | R: 0.5714 | F1: 0.5000 | Support: 7.0
+hedgehog | P: 0.2500 | R: 0.2500 | F1: 0.2500 | Support: 8.0
+helicopter | P: 0.3125 | R: 0.3846 | F1: 0.3448 | Support: 13.0
+ibis | P: 0.2143 | R: 0.2500 | F1: 0.2308 | Support: 12.0
+inline_skate | P: 1.0000 | R: 0.6000 | F1: 0.7500 | Support: 5.0
+joshua_tree | P: 0.4444 | R: 0.4444 | F1: 0.4444 | Support: 9.0
+kangaroo | P: 0.1923 | R: 0.3846 | F1: 0.2564 | Support: 13.0
+ketch | P: 0.7143 | R: 0.8824 | F1: 0.7895 | Support: 17.0
+lamp | P: 1.0000 | R: 0.4444 | F1: 0.6154 | Support: 9.0
+laptop | P: 0.6471 | R: 0.9167 | F1: 0.7586 | Support: 12.0
+llama | P: 0.3571 | R: 0.4545 | F1: 0.4000 | Support: 11.0
+lobster | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+lotus | P: 0.2500 | R: 0.1000 | F1: 0.1429 | Support: 10.0
+mandolin | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+mayfly | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+menorah | P: 0.9167 | R: 0.8462 | F1: 0.8800 | Support: 13.0
+metronome | P: 0.5000 | R: 0.2000 | F1: 0.2857 | Support: 5.0
+minaret | P: 0.8000 | R: 0.7273 | F1: 0.7619 | Support: 11.0
+nautilus | P: 0.3750 | R: 0.3333 | F1: 0.3529 | Support: 9.0
+octopus | P: 1.0000 | R: 0.2000 | F1: 0.3333 | Support: 5.0
+okapi | P: 1.0000 | R: 0.3333 | F1: 0.5000 | Support: 6.0
+pagoda | P: 1.0000 | R: 0.8571 | F1: 0.9231 | Support: 7.0
+panda | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+pigeon | P: 0.3333 | R: 0.1667 | F1: 0.2222 | Support: 6.0
+pizza | P: 0.6667 | R: 0.7500 | F1: 0.7059 | Support: 8.0
+platypus | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 5.0
+pyramid | P: 0.8000 | R: 0.5000 | F1: 0.6154 | Support: 8.0
+revolver | P: 0.5500 | R: 0.8462 | F1: 0.6667 | Support: 13.0
+rhino | P: 0.2727 | R: 0.3333 | F1: 0.3000 | Support: 9.0
+rooster | P: 0.7500 | R: 0.3750 | F1: 0.5000 | Support: 8.0
+saxophone | P: 0.5000 | R: 0.1667 | F1: 0.2500 | Support: 6.0
+schooner | P: 0.8333 | R: 0.5556 | F1: 0.6667 | Support: 9.0
+scissors | P: 0.5000 | R: 0.1667 | F1: 0.2500 | Support: 6.0
+scorpion | P: 0.3125 | R: 0.3846 | F1: 0.3448 | Support: 13.0
+sea_horse | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 8.0
+snoopy | P: 1.0000 | R: 0.6000 | F1: 0.7500 | Support: 5.0
+soccer_ball | P: 0.5455 | R: 0.6667 | F1: 0.6000 | Support: 9.0
+stapler | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 7.0
+starfish | P: 0.4500 | R: 0.6923 | F1: 0.5455 | Support: 13.0
+stegosaurus | P: 0.6250 | R: 0.5556 | F1: 0.5882 | Support: 9.0
+stop_sign | P: 1.0000 | R: 0.4000 | F1: 0.5714 | Support: 10.0
+strawberry | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 5.0
+sunflower | P: 0.7273 | R: 0.6154 | F1: 0.6667 | Support: 13.0
+tick | P: 0.8000 | R: 0.5714 | F1: 0.6667 | Support: 7.0
+trilobite | P: 0.8125 | R: 1.0000 | F1: 0.8966 | Support: 13.0
+umbrella | P: 0.6000 | R: 0.5455 | F1: 0.5714 | Support: 11.0
+watch | P: 0.7442 | R: 0.8889 | F1: 0.8101 | Support: 36.0
+water_lilly | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 6.0
+wheelchair | P: 0.4444 | R: 0.4444 | F1: 0.4444 | Support: 9.0
+wild_cat | P: 0.0000 | R: 0.0000 | F1: 0.0000 | Support: 5.0
+windsor_chair | P: 1.0000 | R: 0.6667 | F1: 0.8000 | Support: 9.0
+wrench | P: 0.2727 | R: 0.5000 | F1: 0.3529 | Support: 6.0
+yin_yang | P: 0.8571 | R: 0.6667 | F1: 0.7500 | Support: 9.0
